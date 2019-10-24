@@ -9,6 +9,6 @@ Content available (or planned)
 
 **Data analysis**
 
-**Data visualisation**
+[**Data visualisation**](data-visualisation)
 
 **Python on the data lake**
