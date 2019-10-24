@@ -3,10 +3,12 @@ Content available (or planned)
 
 [**Getting started in Python**](Getting-python-setup-at-cambridge-assessment) This page has information on the options for using Python at Cambridge Assessment and how to get python set up on your laptop/pc
 
-Data transformation
+**General resources** - books, online courses, etc.
 
-Data analysis
+**Data ETL** - page dedicated to extracting, transforming and loading data in Python
 
-Data visualisation
+**Data analysis**
 
-Python on the data lake
+**Data visualisation**
+
+**Python on the data lake**
